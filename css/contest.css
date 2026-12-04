@@ -1,0 +1,313 @@
+body.contest {
+  margin: 0;
+  background: #192e35;
+  color: #39291c;
+  font: 18px Georgia,serif;
+}
+
+.contest-paper {
+  box-sizing: border-box;
+  width: min(1100px,94%);
+  margin: 24px auto;
+  padding: clamp(18px,5vw,65px);
+  background: repeating-linear-gradient(#ecdfc5 0 31px,#d9c6a7 32px,#ecdfc5 33px);
+  text-align: center;
+  box-shadow: 0 12px 40px #0005;
+}
+
+.contest h1 {
+  font-size: clamp(36px,6vw,76px);
+  margin: .4em 0;
+}
+
+.contest h2 {
+  font-size: clamp(25px,4vw,42px);
+}
+
+.contest-team {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: clamp(6px,2vw,24px);
+}
+
+.contest-team article {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.contest-team img {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  background: #d5c2a0;
+  border: 5px solid #fff3db;
+  box-sizing: border-box;
+}
+
+.contest-team h3 {
+  font-size: clamp(13px,2vw,24px);
+}
+
+.contest-team p {
+  font-size: clamp(12px,1.7vw,18px);
+}
+
+.contest a,.contest button,.contest-link {
+  display: inline-block;
+  padding: 10px 15px;
+  background: #684a34;
+  color: #fff4de;
+  border: 0;
+  border-radius: 4px;
+  text-decoration: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+.contest video {
+  width: 100%;
+  max-width: 760px;
+}
+
+.contest-qr {
+  width: 180px;
+  max-width: 100%;
+  animation: qr-in 1s ease both;
+}
+
+.contest-qr img {
+  width: 100%;
+}
+
+@keyframes qr-in {
+
+  from {
+    opacity: 0;
+    transform: scale(.85);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.contest input {
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+}
+
+.contest-lang {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.contest-places {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+}
+
+.contest-places img {
+  width: 100%;
+  height: auto;
+}
+
+.contest-places article {
+  background: #fff3dc;
+  padding: 12px;
+}
+
+.contest-links {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+  .contest-qr {
+    animation: none;
+  }
+}
+
+/* РАХАТ — обложка исторического альбома */
+
+body.contest {
+  background: #192e35 url('../assets/images/oil-home.webp') center/cover fixed;
+}
+
+.contest-paper {
+  background: linear-gradient(#f4e6cbeb,#e4d0acee),url('../assets/images/paper-grain.png');
+  border: 1px solid #b89a70;
+  box-shadow: 0 15px 60px #0009;
+  position: relative;
+}
+
+.school-art {
+  margin: 0 auto 12px;
+  max-width: 850px;
+}
+
+.school-art img {
+  width: 100%;
+  display: block;
+  max-height: 220px;
+}
+
+.school-art figcaption {
+  font-size: 12px;
+  letter-spacing: .25em;
+  color: #76583d;
+}
+
+.contest-team article {
+  background: #f8ecd3;
+  padding: clamp(5px,1.5vw,16px);
+  box-shadow: 2px 5px 12px #684a3433;
+  border: 1px solid #c5ad87;
+}
+
+.contest-team img {
+  aspect-ratio: 4/5;
+  filter: sepia(.35) saturate(.72) contrast(.96);
+  border: 4px solid #fff6e4;
+  display: block;
+}
+
+.contest-team article:nth-child(2) {
+  transform: translateY(-4px);
+}
+
+.contest-team h3 {
+  margin: .65em 0 .3em;
+}
+
+.contest-team p {
+  margin: .3em 0 .7em;
+}
+
+.contest a:focus-visible,.contest button:focus-visible {
+  outline: 3px solid #ad7735;
+  outline-offset: 3px;
+}
+
+@media(max-width:480px) {
+
+  .contest-paper {
+    padding: 14px 9px;
+  }
+
+  .contest-team {
+    gap: 5px;
+  }
+
+  .contest-team article {
+    padding: 4px;
+  }
+
+  .contest-team img {
+    border-width: 2px;
+  }
+
+  .contest-team h3 {
+    font-size: 12px;
+  }
+
+  .contest-team p {
+    font-size: 11px;
+  }
+
+  .school-art img {
+    max-height: 140px;
+  }
+}
+
+.school-art img {
+  max-height: none;
+  aspect-ratio: 3.56;
+  object-fit: cover;
+  border: 4px solid #e9d4a7;
+  box-sizing: border-box;
+}
+
+/* РАХАТ — живописные края, без рамки */
+
+.school-art {
+  max-width: 900px;
+  margin: 0 auto 12px;
+}
+
+.school-art img {
+  border: 0;
+  aspect-ratio: auto;
+  object-fit: contain;
+  max-height: none;
+  mix-blend-mode: multiply;
+}
+
+.school-art {
+  max-width: 1000px;
+}
+
+.school-art img {
+  width: 100%;
+  height: auto;
+  max-height: none!important;
+  mix-blend-mode: multiply;
+  mask-image: linear-gradient(to bottom,transparent,#000 5%,#000 95%,transparent);
+}
+
+.school-history {
+  margin: 30px auto;
+  padding: 22px 0;
+  border-block: 1px solid #aa875d;
+  text-align: center;
+}
+
+.school-history h2 {
+  font-size: clamp(23px,3vw,36px);
+}
+
+.school-dates {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 12px;
+}
+
+.school-dates article {
+  padding: 12px 5px;
+  border-bottom: 2px solid #a77b48;
+}
+
+.school-dates strong,.school-dates span {
+  display: block;
+}
+
+.school-dates strong {
+  font-size: 28px;
+  color: #82512d;
+}
+
+.school-dates span {
+  font-size: 15px;
+}
+
+.contest .school-source {
+  background: none;
+  color: #684a34;
+  text-decoration: underline;
+  font-size: 14px;
+  padding: 0;
+}
+
+@media(max-width:600px) {
+
+  .school-dates {
+    grid-template-columns: repeat(2,1fr);
+  }
+}

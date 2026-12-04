@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<!-- РАХАТ — вступительная страница и команда -->
+<html lang="kk">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="css/contest.css" rel="stylesheet"/>
+<title>Музей — тарих бесігі</title>
+</head>
+<body class="contest">
+<main class="contest-paper">
+<div class="contest-lang">
+<button onclick="choose('kk')">ҚАЗ</button>
+<button onclick="choose('ru')">РУС</button>
+</div>
+<section data-lang="kk">
+<p>KAZAKHSTAN · PAVLODAR · 2026</p>
+<h1>Музей — тарих бесігі</h1>
+<figure class="school-art">
+<img alt="" src="assets/images/school-painted.webp"/>
+<figcaption>№12 · PAVLODAR</figcaption>
+</figure>
+<h2>Тарих пен мәдениет қазынасы сыр шертеді</h2>
+<p>Қалижан Бекқожин атындағы №12 жалпы орта білім беру мектебі · 11 «А»</p>
+<section class="school-history">
+<h2>Мектеп тарихы</h2>
+<div class="school-dates">
+<article><strong>1960</strong><span>Мектеп ашылды</span>
+</article>
+<article><strong>1990</strong><span>Аралас оқытуға көшті</span>
+</article>
+<article><strong>1996</strong><span>Қалижан Бекқожин есімі берілді</span>
+</article>
+<article><strong>2004</strong><span>Қазақ тілінде оқытуға көшті</span>
+</article>
+</div>
+<p>Мектепте ақынның әдеби мұрасын танытатын «Қалижантану» орталығы бар. 1996 жылғы 3 сәуірдегі №384 қаулы бойынша мектепке ақынның есімі берілді.</p>
+<a class="school-source" href="https://goo.kz/content/fromorg/25?lang=ru&amp;page=7" target="_blank" rel="noopener">Дереккөз</a>
+</section>
+<div class="contest-team">
+<article>
+<img alt="Баяндин Рахатали" src="assets/team/rahatali.webp"/>
+<h3>Баяндин Рахатали</h3>
+<p>Сайтты әзірлеу және бейімдеу</p>
+</article>
+<article>
+<img alt="Шәкір Елдос" src="assets/team/eldos.webp"/>
+<h3>Шәкір Елдос</h3>
+<p>Мультимедиа және маршрут</p>
+</article>
+<article>
+<img alt="Имангазина Аружан" src="assets/team/aruzhan.webp"/>
+<h3>Имангазина Аружан</h3>
+<p>Тарихи материалдар және таныстырылым</p>
+</article>
+</div>
+<p>Жетекшілер: Елеукенова У.Е. · Есаман Н.Б.</p>
+<a href="museum.html" onclick="localStorage.setItem('museum-lang','kz')">Саяхатты бастау →</a>
+</section>
+<section data-lang="ru" hidden="">
+<p>KAZAKHSTAN · PAVLODAR · 2026</p>
+<h1>Музей — колыбель истории</h1>
+<figure class="school-art">
+<img alt="" src="assets/images/school-painted.webp"/>
+<figcaption>№12 · PAVLODAR</figcaption>
+</figure>
+<h2>Сокровища истории и культуры рассказывают свои истории</h2>
+<p>Средняя общеобразовательная школа №12 имени Калижана Бекхожина · 11 «А»</p>
+<section class="school-history">
+<h2>История школы</h2>
+<div class="school-dates">
+<article><strong>1960</strong><span>Открытие школы</span>
+</article>
+<article><strong>1990</strong><span>Смешанное обучение</span>
+</article>
+<article><strong>1996</strong><span>Присвоение имени поэта</span>
+</article>
+<article><strong>2004</strong><span>Обучение на казахском языке</span>
+</article>
+</div>
+<p>В школе действует центр «Қалижантану», посвящённый наследию поэта. Его имя присвоено школе постановлением №384 от 3 апреля 1996 года.</p>
+<a class="school-source" href="https://goo.kz/content/fromorg/25?lang=ru&amp;page=7" target="_blank" rel="noopener">Источник: сайт школы</a>
+</section>
+<div class="contest-team">
+<article>
+<img alt="Баяндин Рахатали" src="assets/team/rahatali.webp"/>
+<h3>Баяндин Рахатали</h3>
+<p>Разработка и адаптация сайта</p>
+</article>
+<article>
+<img alt="Шәкір Елдос" src="assets/team/eldos.webp"/>
+<h3>Шәкір Елдос</h3>
+<p>Мультимедиа и маршрут</p>
+</article>
+<article>
+<img alt="Имангазина Аружан" src="assets/team/aruzhan.webp"/>
+<h3>Имангазина Аружан</h3>
+<p>Исторические материалы и презентация</p>
+</article>
+</div>
+<p>Руководители: Елеукенова У.Е. · Есаман Н.Б.</p>
+<a href="museum.html" onclick="localStorage.setItem('museum-lang','ru')">Начать путешествие →</a>
+</section>
+<script>function choose(l){l=l==='ru'?'ru':'kk';try{localStorage.setItem('museum-lang',l==='kk'?'kz':'ru')}catch(e){}document.documentElement.lang=l;document.querySelectorAll('[data-lang]').forEach(s=>s.hidden=s.dataset.lang!==l)};let saved='kz';try{saved=localStorage.getItem('museum-lang')||'kz'}catch(e){}choose(saved==='ru'?'ru':'kk');</script>
+</main>
+</body>
+</html>
